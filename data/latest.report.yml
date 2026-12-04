@@ -2,30 +2,30 @@ about:
   description: "JavaScript toolchain for working with WebAssembly Components"
   license: Apache-2.0
   homepage: https://bytecodealliance.github.io/jco/
-  head: 1f547c7
+  head: 4bf2347
   archived: false
   latestVersion: "preview1-shim-v0.0.1"
   latestRelease: "preview1-shim-v0.0.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:07:07Z
+  collectedAt: 2026-12-04T02:02:25Z
 timeline:
   created: 2022-12-09
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 
 popularity:
   star: 1022
-  watcher: 9
+  watcher: 8
   fork: 153
   release: 345
   contributor: 96
-  pullRequest: 2192
-  issue: 410
+  pullRequest: 2197
+  issue: 412
 language:
-  TypeScript: 7462284
-  Rust: 2776935
-  JavaScript: 1508370
+  TypeScript: 7559680
+  Rust: 2777839
+  JavaScript: 1526192
   Just: 28845
   C: 10994
   Python: 10086
@@ -34,101 +34,101 @@ language:
   C++: 2435
   HTML: 1383
   MoonBit: 427
-totalBytes: 11809785
+totalBytes: 11925907
 recent:
   last30d:
-    since: 2026-11-02
-    release: 22
-    mergedPR: 148
-    openPR: 4
-    closedIssue: 25
-    openIssue: 3
-    commit: 578
+    since: 2026-11-04
+    release: 21
+    mergedPR: 143
+    openPR: 5
+    closedIssue: 23
+    openIssue: 4
+    commit: 588
   last60d:
-    since: 2026-10-03
-    release: 54
-    mergedPR: 310
-    openPR: 5
-    closedIssue: 36
-    openIssue: 3
-    commit: 931
+    since: 2026-10-05
+    release: 52
+    mergedPR: 300
+    openPR: 6
+    closedIssue: 34
+    openIssue: 4
+    commit: 941
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 87
-    mergedPR: 457
-    openPR: 5
-    closedIssue: 46
-    openIssue: 3
-    commit: 1478
+    mergedPR: 452
+    openPR: 6
+    closedIssue: 45
+    openIssue: 4
+    commit: 1488
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 100
-    mergedPR: 834
-    openPR: 5
+    mergedPR: 835
+    openPR: 6
     closedIssue: 75
-    openIssue: 4
-    commit: 2530
+    openIssue: 5
+    commit: 2540
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 100
-    mergedPR: 1162
-    openPR: 5
-    closedIssue: 120
-    openIssue: 4
-    commit: 3289
+    mergedPR: 1163
+    openPR: 6
+    closedIssue: 121
+    openIssue: 5
+    commit: 3299
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 100
-    mergedPR: 1612
-    openPR: 5
-    closedIssue: 199
-    openIssue: 4
-    commit: 3863
+    mergedPR: 1615
+    openPR: 6
+    closedIssue: 200
+    openIssue: 5
+    commit: 3872
 total:
   release: 345
-  mergedPR: 1917
-  openPR: 5
-  closedIssue: 405
-  openIssue: 5
-  commit: 4338
+  mergedPR: 1920
+  openPR: 6
+  closedIssue: 406
+  openIssue: 6
+  commit: 4348
 ---
 path: /home/runner/.x-repo/github.com/bytecodealliance/jco
-collectedAt: 2026-12-02T23:07:52Z
+collectedAt: 2026-12-04T02:03:02Z
 loc:
   TypeScript:
-    code: 185125
-    comments: 24992
-    blanks: 18096
-    files: 1857
+    code: 186960
+    comments: 25347
+    blanks: 18261
+    files: 1866
   WebAssembly:
-    code: 55142
+    code: 55159
     comments: 2408
-    blanks: 2339
-    files: 218
+    blanks: 2340
+    files: 219
   Rust:
-    code: 54199
-    comments: 2048
-    blanks: 3854
+    code: 54220
+    comments: 2050
+    blanks: 3855
     files: 184
   JavaScript:
-    code: 44826
-    comments: 2999
-    blanks: 3895
-    files: 473
+    code: 45241
+    comments: 3034
+    blanks: 3922
+    files: 476
   Yaml:
-    code: 9081
+    code: 9085
     comments: 16
     blanks: 2172
     files: 7
   Json:
-    code: 4014
+    code: 4072
     comments: 0
     blanks: 6
-    files: 87
+    files: 89
   Toml:
-    code: 1043
-    comments: 115
-    blanks: 155
+    code: 1050
+    comments: 116
+    blanks: 157
     files: 34
   Python:
     code: 334
@@ -175,21 +175,26 @@ loc:
     comments: 2
     blanks: 4
     files: 1
+  Handlebars:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
   Markdown:
     code: 0
-    comments: 17087
-    blanks: 8201
-    files: 182
+    comments: 17391
+    blanks: 8290
+    files: 184
   Text:
     code: 0
     comments: 1
     blanks: 0
     files: 1
 total:
-  code: 355724
-  comments: 52691
-  blanks: 39590
-  files: 3077
+  code: 358087
+  comments: 53388
+  blanks: 39875
+  files: 3095
 ---
 
 ---
