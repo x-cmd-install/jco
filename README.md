@@ -48,12 +48,12 @@ Total: **357,546** lines of code across **2752** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 21 | 134 | 5 | 23 | 4 | 589 |
-| last60d | 2026-10-06 | 50 | 290 | 6 | 34 | 4 | 942 |
-| 90d | 2026-09-06 | 87 | 438 | 6 | 45 | 4 | 1489 |
-| last180d | 2026-06-08 | 100 | 827 | 6 | 75 | 5 | 2541 |
-| 360d | 2025-12-10 | 100 | 1164 | 6 | 121 | 5 | 3300 |
-| last720d | 2024-12-15 | 100 | 1616 | 6 | 200 | 5 | 3873 |
+| 30d | 2026-11-06 | 21 | 134 | 5 | 23 | 4 | 0 |
+| last60d | 2026-10-07 | 44 | 290 | 6 | 34 | 4 | 0 |
+| 90d | 2026-09-07 | 86 | 428 | 6 | 45 | 4 | 0 |
+| last180d | 2026-06-09 | 100 | 824 | 6 | 75 | 5 | 0 |
+| 360d | 2025-12-11 | 100 | 1162 | 6 | 121 | 5 | 0 |
+| last720d | 2024-12-16 | 100 | 1616 | 6 | 200 | 5 | 3873 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for jco lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:20:31Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:03:29Z._
