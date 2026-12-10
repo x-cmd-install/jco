@@ -14,11 +14,11 @@ x install jco
 
 ## Code insight
 
-Total: **358,012** lines of code across **2760** files in the top 5 languages.
+Total: **358,018** lines of code across **2760** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 187,068 | 25,382 | 18,270 | 1869 |
+| TypeScript | 187,074 | 25,393 | 18,270 | 1869 |
 | WebAssembly | 55,240 | 2,418 | 2,349 | 221 |
 | Rust | 54,372 | 2,060 | 3,865 | 184 |
 | JavaScript | 45,354 | 3,043 | 3,934 | 479 |
@@ -33,7 +33,7 @@ Total: **358,012** lines of code across **2760** files in the top 5 languages.
 ## Release
 
 - **Latest**: `preview1-shim-v0.0.1` (2026-12-02)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **358,012** lines of code across **2760** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 345 · **Merged PRs**: 1936 · **Open PRs**: 6 · **Closed issues**: 408 · **Open issues**: 5 · **Commits**: 4375
+- **Releases**: 345 · **Merged PRs**: 1937 · **Open PRs**: 6 · **Closed issues**: 408 · **Open issues**: 5 · **Commits**: 4376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 21 | 143 | 5 | 23 | 3 | 0 |
-| last60d | 2026-10-10 | 43 | 294 | 6 | 36 | 3 | 0 |
-| 90d | 2026-09-10 | 77 | 413 | 6 | 47 | 3 | 0 |
-| last180d | 2026-06-12 | 100 | 829 | 6 | 77 | 4 | 0 |
-| 360d | 2025-12-14 | 100 | 1171 | 6 | 121 | 4 | 0 |
-| last720d | 2024-12-19 | 100 | 1631 | 6 | 201 | 4 | 3899 |
+| 30d | 2026-11-10 | 21 | 142 | 5 | 22 | 3 | 0 |
+| last60d | 2026-10-11 | 43 | 292 | 6 | 36 | 3 | 0 |
+| 90d | 2026-09-11 | 77 | 409 | 6 | 47 | 3 | 0 |
+| last180d | 2026-06-13 | 100 | 830 | 6 | 76 | 4 | 0 |
+| 360d | 2025-12-15 | 100 | 1172 | 6 | 120 | 4 | 0 |
+| last720d | 2024-12-20 | 100 | 1632 | 6 | 201 | 4 | 3900 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for jco lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:58:45Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:45:11Z._
