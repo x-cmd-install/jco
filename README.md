@@ -38,22 +38,22 @@ Total: **358,029** lines of code across **2762** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,026 · **Forks**: 154 · **Open issues**: 414 · **Contributors**: 97
+- **Stars**: 1,027 · **Forks**: 154 · **Open issues**: 415 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 345 · **Merged PRs**: 1940 · **Open PRs**: 8 · **Closed issues**: 409 · **Open issues**: 5 · **Commits**: 4381
+- **Releases**: 345 · **Merged PRs**: 1940 · **Open PRs**: 10 · **Closed issues**: 409 · **Open issues**: 6 · **Commits**: 4381
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 13 | 112 | 7 | 21 | 3 | 317 |
-| last60d | 2026-10-15 | 37 | 271 | 8 | 37 | 3 | 845 |
-| 90d | 2026-09-15 | 70 | 391 | 8 | 46 | 3 | 1140 |
-| last180d | 2026-06-17 | 100 | 807 | 8 | 72 | 4 | 2491 |
-| 360d | 2025-12-19 | 100 | 1174 | 8 | 121 | 4 | 3307 |
-| last720d | 2024-12-24 | 100 | 1635 | 8 | 200 | 4 | 3905 |
+| 30d | 2026-11-15 | 13 | 111 | 9 | 21 | 4 | 317 |
+| last60d | 2026-10-16 | 34 | 268 | 10 | 37 | 4 | 845 |
+| 90d | 2026-09-16 | 70 | 389 | 10 | 46 | 4 | 1140 |
+| last180d | 2026-06-18 | 100 | 806 | 10 | 72 | 5 | 2491 |
+| 360d | 2025-12-20 | 100 | 1174 | 10 | 121 | 5 | 3307 |
+| last720d | 2024-12-25 | 100 | 1635 | 10 | 199 | 5 | 3905 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for jco lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:29:24Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:04:40Z._
