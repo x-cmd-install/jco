@@ -33,7 +33,7 @@ Total: **370,491** lines of code across **2841** files in the top 5 languages.
 ## Release
 
 - **Latest**: `rolldown-plugin-jco-v0.3.0` (2026-12-21)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **370,491** lines of code across **2841** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 360 · **Merged PRs**: 1995 · **Open PRs**: 10 · **Closed issues**: 411 · **Open issues**: 11 · **Commits**: 4507
+- **Releases**: 360 · **Merged PRs**: 1996 · **Open PRs**: 14 · **Closed issues**: 411 · **Open issues**: 11 · **Commits**: 4508
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 28 | 135 | 8 | 15 | 8 | 316 |
-| last60d | 2026-10-24 | 47 | 298 | 9 | 34 | 9 | 892 |
-| 90d | 2026-09-24 | 79 | 422 | 10 | 47 | 9 | 1207 |
-| last180d | 2026-06-26 | 100 | 841 | 10 | 70 | 10 | 2572 |
-| 360d | 2025-12-28 | 100 | 1227 | 10 | 123 | 10 | 3428 |
-| last720d | 2025-01-02 | 100 | 1690 | 10 | 200 | 10 | 4031 |
+| 30d | 2026-11-24 | 28 | 136 | 12 | 10 | 8 | 317 |
+| last60d | 2026-10-25 | 47 | 292 | 13 | 34 | 9 | 893 |
+| 90d | 2026-09-25 | 78 | 423 | 14 | 47 | 9 | 1208 |
+| last180d | 2026-06-27 | 100 | 842 | 14 | 70 | 10 | 2573 |
+| 360d | 2025-12-29 | 100 | 1226 | 14 | 122 | 10 | 3429 |
+| last720d | 2025-01-03 | 100 | 1691 | 14 | 200 | 10 | 4032 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for jco lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:47:58Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:10:25Z._
