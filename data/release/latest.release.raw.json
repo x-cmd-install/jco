@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 209043,
       "digest": "sha256:64ef1d6f9ac26414657ae9e96db9a3ad6e6325271d3e997d85c0f3e951da4c17",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-18T15:26:49Z",
       "updated_at": "2026-12-18T15:26:49Z",
       "browser_download_url": "https://github.com/bytecodealliance/jco/releases/download/jco-v1.44.0/bytecodealliance-jco-1.44.0.tgz"
