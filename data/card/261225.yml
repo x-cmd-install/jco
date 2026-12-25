@@ -1,0 +1,200 @@
+about:
+  description: "JavaScript toolchain for working with WebAssembly Components"
+  license: Apache-2.0
+  homepage: https://bytecodealliance.github.io/jco/
+  head: 7e36dbf
+  archived: false
+  latestVersion: "rolldown-plugin-jco-v0.3.0"
+  latestRelease: "rolldown-plugin-jco-v0.3.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T06:47:52Z
+timeline:
+  created: 2022-12-09
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-21
+  lastPrerelease: 
+popularity:
+  star: 1029
+  watcher: 8
+  fork: 154
+  release: 360
+  contributor: 98
+  pullRequest: 2288
+  issue: 422
+language:
+  TypeScript: 8135999
+  Rust: 2962327
+  JavaScript: 1577829
+  Just: 28837
+  C: 10994
+  Python: 10086
+  WebAssembly: 4085
+  Shell: 2904
+  C++: 2435
+  HTML: 1383
+  MoonBit: 510
+totalBytes: 12737389
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 28
+    mergedPR: 132
+    openPR: 11
+    closedIssue: 10
+    openIssue: 8
+    commit: 348
+  last60d:
+    since: 2026-10-26
+    release: 47
+    mergedPR: 297
+    openPR: 12
+    closedIssue: 34
+    openIssue: 9
+    commit: 924
+  last90d:
+    since: 2026-09-26
+    release: 78
+    mergedPR: 422
+    openPR: 13
+    closedIssue: 47
+    openIssue: 9
+    commit: 1239
+  last180d:
+    since: 2026-06-28
+    release: 100
+    mergedPR: 843
+    openPR: 13
+    closedIssue: 70
+    openIssue: 10
+    commit: 2604
+  last360d:
+    since: 2025-12-30
+    release: 100
+    mergedPR: 1231
+    openPR: 13
+    closedIssue: 122
+    openIssue: 10
+    commit: 3460
+  last720d:
+    since: 2025-01-04
+    release: 100
+    mergedPR: 1698
+    openPR: 13
+    closedIssue: 200
+    openIssue: 10
+    commit: 4063
+total:
+  release: 360
+  mergedPR: 2003
+  openPR: 13
+  closedIssue: 411
+  openIssue: 11
+  commit: 4539
+---
+path: /home/runner/.x-repo/github.com/bytecodealliance/jco
+collectedAt: 2026-12-25T06:48:32Z
+loc:
+  TypeScript:
+    code: 198908
+    comments: 29274
+    blanks: 19465
+    files: 1944
+  Rust:
+    code: 57878
+    comments: 2195
+    blanks: 4286
+    files: 210
+  WebAssembly:
+    code: 55295
+    comments: 2421
+    blanks: 2351
+    files: 223
+  JavaScript:
+    code: 46264
+    comments: 3257
+    blanks: 4043
+    files: 493
+  Yaml:
+    code: 9303
+    comments: 17
+    blanks: 2237
+    files: 7
+  Json:
+    code: 5459
+    comments: 0
+    blanks: 6
+    files: 92
+  Toml:
+    code: 1205
+    comments: 131
+    blanks: 175
+    files: 38
+  Python:
+    code: 334
+    comments: 11
+    blanks: 106
+    files: 8
+  C:
+    code: 305
+    comments: 21
+    blanks: 62
+    files: 8
+  Html:
+    code: 240
+    comments: 31
+    blanks: 3
+    files: 7
+  Css:
+    code: 233
+    comments: 0
+    blanks: 0
+    files: 1
+  Svg:
+    code: 143
+    comments: 0
+    blanks: 4
+    files: 1
+  Svelte:
+    code: 85
+    comments: 0
+    blanks: 9
+    files: 1
+  Cpp:
+    code: 76
+    comments: 0
+    blanks: 19
+    files: 4
+  Sh:
+    code: 56
+    comments: 16
+    blanks: 13
+    files: 2
+  Protobuf:
+    code: 11
+    comments: 2
+    blanks: 4
+    files: 1
+  Handlebars:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 17966
+    blanks: 8567
+    files: 192
+  Text:
+    code: 0
+    comments: 1
+    blanks: 0
+    files: 1
+total:
+  code: 376609
+  comments: 58617
+  blanks: 42021
+  files: 3234
+---
+
+---
