@@ -2,12 +2,12 @@ about:
   description: "JavaScript toolchain for working with WebAssembly Components"
   license: Apache-2.0
   homepage: https://bytecodealliance.github.io/jco/
-  head: 7e36dbf
+  head: c9ce440
   archived: false
   latestVersion: "rolldown-plugin-jco-v0.3.0"
   latestRelease: "rolldown-plugin-jco-v0.3.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:47:52Z
+  collectedAt: 2026-12-26T06:29:31Z
 timeline:
   created: 2022-12-09
   lastCommit: 2026-12-25
@@ -20,12 +20,12 @@ popularity:
   fork: 154
   release: 360
   contributor: 98
-  pullRequest: 2288
+  pullRequest: 2294
   issue: 422
 language:
-  TypeScript: 8135999
-  Rust: 2962327
-  JavaScript: 1577829
+  TypeScript: 8190133
+  Rust: 2966765
+  JavaScript: 1595810
   Just: 28837
   C: 10994
   Python: 10086
@@ -34,94 +34,94 @@ language:
   C++: 2435
   HTML: 1383
   MoonBit: 510
-totalBytes: 12737389
+totalBytes: 12813942
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 28
-    mergedPR: 132
-    openPR: 11
-    closedIssue: 10
-    openIssue: 8
-    commit: 348
+    mergedPR: 143
+    openPR: 4
+    closedIssue: 17
+    openIssue: 1
+    commit: 382
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 47
-    mergedPR: 297
-    openPR: 12
-    closedIssue: 34
-    openIssue: 9
-    commit: 924
+    mergedPR: 307
+    openPR: 5
+    closedIssue: 40
+    openIssue: 2
+    commit: 958
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 78
-    mergedPR: 422
-    openPR: 13
-    closedIssue: 47
-    openIssue: 9
-    commit: 1239
+    mergedPR: 435
+    openPR: 6
+    closedIssue: 53
+    openIssue: 2
+    commit: 1273
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 100
-    mergedPR: 843
-    openPR: 13
-    closedIssue: 70
-    openIssue: 10
-    commit: 2604
+    mergedPR: 847
+    openPR: 6
+    closedIssue: 75
+    openIssue: 3
+    commit: 2638
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 100
-    mergedPR: 1231
-    openPR: 13
-    closedIssue: 122
-    openIssue: 10
-    commit: 3460
+    mergedPR: 1244
+    openPR: 6
+    closedIssue: 129
+    openIssue: 3
+    commit: 3494
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 100
-    mergedPR: 1698
-    openPR: 13
-    closedIssue: 200
-    openIssue: 10
-    commit: 4063
+    mergedPR: 1711
+    openPR: 6
+    closedIssue: 207
+    openIssue: 3
+    commit: 4097
 total:
   release: 360
-  mergedPR: 2003
-  openPR: 13
-  closedIssue: 411
-  openIssue: 11
-  commit: 4539
+  mergedPR: 2016
+  openPR: 6
+  closedIssue: 418
+  openIssue: 4
+  commit: 4573
 ---
 path: /home/runner/.x-repo/github.com/bytecodealliance/jco
-collectedAt: 2026-12-25T06:48:32Z
+collectedAt: 2026-12-26T06:30:09Z
 loc:
   TypeScript:
-    code: 198908
-    comments: 29274
-    blanks: 19465
-    files: 1944
+    code: 199978
+    comments: 29484
+    blanks: 19614
+    files: 1951
   Rust:
-    code: 57878
-    comments: 2195
-    blanks: 4286
-    files: 210
+    code: 57951
+    comments: 2201
+    blanks: 4294
+    files: 211
   WebAssembly:
-    code: 55295
-    comments: 2421
-    blanks: 2351
-    files: 223
+    code: 55390
+    comments: 2428
+    blanks: 2362
+    files: 224
   JavaScript:
-    code: 46264
-    comments: 3257
-    blanks: 4043
-    files: 493
+    code: 46668
+    comments: 3266
+    blanks: 4072
+    files: 496
   Yaml:
-    code: 9303
+    code: 9315
     comments: 17
-    blanks: 2237
+    blanks: 2241
     files: 7
   Json:
-    code: 5459
+    code: 5469
     comments: 0
     blanks: 6
     files: 92
@@ -182,8 +182,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 17966
-    blanks: 8567
+    comments: 18021
+    blanks: 8581
     files: 192
   Text:
     code: 0
@@ -191,10 +191,10 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 376609
-  comments: 58617
-  blanks: 42021
-  files: 3234
+  code: 378273
+  comments: 58906
+  blanks: 42237
+  files: 3246
 ---
 
 ---
