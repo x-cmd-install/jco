@@ -42,18 +42,18 @@ Total: **377,464** lines of code across **2889** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 360 · **Merged PRs**: 2016 · **Open PRs**: 6 · **Closed issues**: 418 · **Open issues**: 4 · **Commits**: 4573
+- **Releases**: 360 · **Merged PRs**: 2016 · **Open PRs**: 7 · **Closed issues**: 418 · **Open issues**: 4 · **Commits**: 4573
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 28 | 143 | 4 | 17 | 1 | 382 |
-| last60d | 2026-10-27 | 47 | 307 | 5 | 40 | 2 | 958 |
-| 90d | 2026-09-27 | 78 | 435 | 6 | 53 | 2 | 1273 |
-| last180d | 2026-06-29 | 100 | 847 | 6 | 75 | 3 | 2638 |
-| 360d | 2025-12-31 | 100 | 1244 | 6 | 129 | 3 | 3494 |
-| last720d | 2025-01-05 | 100 | 1711 | 6 | 207 | 3 | 4097 |
+| 30d | 2026-11-27 | 28 | 135 | 5 | 17 | 1 | 382 |
+| last60d | 2026-10-28 | 46 | 291 | 6 | 40 | 2 | 958 |
+| 90d | 2026-09-28 | 78 | 424 | 7 | 53 | 2 | 1273 |
+| last180d | 2026-06-30 | 100 | 842 | 7 | 74 | 2 | 2638 |
+| 360d | 2026-01-01 | 100 | 1244 | 7 | 129 | 3 | 3494 |
+| last720d | 2025-01-06 | 100 | 1711 | 7 | 207 | 3 | 4097 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for jco lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:30:15Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:20:48Z._
